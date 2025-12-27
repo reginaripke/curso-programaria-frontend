@@ -2,25 +2,17 @@
 
 Este projeto foi desenvolvido durante o curso **Eu ProgrAmo – Front-End**, da **PrograMaria**, com o objetivo de aplicar conceitos básicos de desenvolvimento web.
 
-## 🚀 Sobre o projeto
-- Construção de uma **página web completa**, aplicando HTML, CSS e JavaScript.
-- Prática de **estruturação de arquivos**, estilização de elementos e interatividade.
-- Uso de **Git e GitHub** para versionamento do código.
+## Sobre o projeto
+O projeto consiste na construção de uma página web completa, utilizando **HTML, CSS e JavaScript**. Permitiu praticar a estruturação de arquivos, estilização de elementos e criação de interatividade, além do uso de **Git e GitHub** para versionamento de código.
 
-## 🛠 Tecnologias utilizadas
+## Tecnologias utilizadas
 - HTML
 - CSS
 - JavaScript
 - Git & GitHub
 
-## 📚 Aprendizados
+## Aprendizados
 - Estruturação de páginas web
 - Estilização responsiva
-- Manipulação de DOM com JavaScript
+- Manipulação do DOM com JavaScript
 - Controle de versões e boas práticas de commits
-
-## 🎯 Objetivo
-Este projeto marca o início da jornada em **desenvolvimento Front-End**, servindo como base para projetos futuros e prática contínua.
-
-## 🔗 Status
-✅ Concluído
